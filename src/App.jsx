@@ -4,6 +4,7 @@ import Menu from './components/Menu';
 import { LeftSidebar, RightSidebar } from './components/Sidebar';
 import ProductGrid from './components/ProductGrid';
 import Footer from './components/Footer';
+import ChatSupport from './components/ChatSupport';
 
 export default function App() {
   return (
@@ -16,6 +17,7 @@ export default function App() {
         <RightSidebar />
       </div>
       <Footer />
+      <ChatSupport />
     </div>
   );
 }
