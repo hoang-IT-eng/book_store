@@ -340,3 +340,96 @@ body {
 .chat-input-row button:hover {
   background: #cc4400;
 }
+
+/* ===== AUTH MODAL ===== */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-box {
+  background: #fff;
+  border-radius: 8px;
+  width: 340px;
+  overflow: hidden;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.25);
+}
+
+.modal-header {
+  background: linear-gradient(to bottom, #555, #222);
+  color: #fff;
+  padding: 12px 16px;
+  font-weight: bold;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.modal-header button {
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.modal-body {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.modal-body input {
+  padding: 9px 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+  outline: none;
+}
+
+.modal-body input:focus {
+  border-color: #ff6600;
+}
+
+.modal-btn {
+  background: #ff6600;
+  color: #fff;
+  border: none;
+  padding: 10px;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.modal-btn:hover { background: #cc4400; }
+.modal-btn:disabled { background: #ccc; cursor: not-allowed; }
+
+.modal-error {
+  color: #cc0000;
+  font-size: 13px;
+  text-align: center;
+}
+
+.modal-switch {
+  text-align: center;
+  font-size: 13px;
+  color: #555;
+}
+
+.modal-switch span {
+  color: #ff6600;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Chat status indicator */
+.chat-status { font-size: 11px; margin-left: 6px; }
+.chat-status.online { color: #4caf50; }
+.chat-status.offline { color: #f44336; }

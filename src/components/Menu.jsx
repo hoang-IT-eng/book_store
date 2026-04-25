@@ -3,10 +3,9 @@ const menuItems = [
   { label: 'DỊCH VỤ', href: '#' },
   { label: 'TIN KHUYẾN MÃI', href: '#' },
   { label: 'GIAO HÀNG', href: '#' },
-  { label: 'ĐĂNG NHẬP', href: '#' },
 ];
 
-export default function Menu() {
+export default function Menu({ user, onLoginClick, onLogout }) {
   return (
     <nav className="menu">
       <ul>
@@ -15,6 +14,17 @@ export default function Menu() {
             <a href={item.href}>{item.label}</a>
           </li>
         ))}
+        <li>
+          {user ? (
+            <a href="#" onClick={(e) => { e.preventDefault(); onLogout(); }}>
+              👤 {user.name} &nbsp;|&nbsp; Đăng xuất
+            </a>
+          ) : (
+            <a href="#" onClick={(e) => { e.preventDefault(); onLoginClick(); }}>
+              👤 ĐĂNG NHẬP
+            </a>
+          )}
+        </li>
       </ul>
     </nav>
   );
